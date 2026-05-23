@@ -1,0 +1,20 @@
+Contact Intelligence v1.0 — Initial Release
+
+Extract business contacts from your Outlook inbox using Claude AI.
+
+**What's included:**
+- AI-powered email signature reading (Claude AI / BYOK)
+- Full Outlook inbox + sent folder scan
+- Clean 3-tab Excel output (Summary, All Contacts, Skipped)
+- Smart deduplication & colleague filtering
+- One-click daily sync via desktop shortcut
+
+**System Requirements:**
+- Windows 10 / 11
+- Microsoft Outlook (desktop app)
+- Claude AI API key (console.anthropic.com)
+
+**How to install:**
+1. Download and unzip the file
+2. Run ContactIntelligence_Setup.exe as Administrator
+3. Follow the setup wizard
